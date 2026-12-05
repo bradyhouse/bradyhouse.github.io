@@ -1,0 +1,5 @@
+:HL["/fiddles/f/next/fiddle-0004-DynamicRoutes/_next/static/chunks/3vse-p1_hlnae.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"catch-all","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"posts","h":262240,"c":"$Q2"}]]
+0:{"b":"uACZqpK1A13VeAGdLkqZ-","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

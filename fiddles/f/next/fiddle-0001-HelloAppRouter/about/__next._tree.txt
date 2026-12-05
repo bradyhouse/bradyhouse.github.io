@@ -1,0 +1,4 @@
+:HL["/fiddles/f/next/fiddle-0001-HelloAppRouter/_next/static/chunks/3vse-p1_hlnae.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"BRKHnAynec_TCMD_QKZ25","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
