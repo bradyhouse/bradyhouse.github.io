@@ -146,3 +146,4 @@ fiddles/chef/test
 # Python
 .ipynb_checkpoints/
 .venv/
+_site-src/node_modules
