@@ -18,13 +18,16 @@ const stats: Stats = {
 // That HTML is the first paint and the no-JS / no-WebGL fallback; cathode mounts over it.
 const staticPage = (): Plugin => ({
   name: 'static-page',
-  transformIndexHtml: html => html.replace('<!--PAGE-->', renderPage(stats)),
+  transformIndexHtml: html => html
+    .replace('<!--PAGE-->', renderPage(stats))
+    .replaceAll('{{TOTAL}}', String(stats.total)),
 })
 
-// P0–P3 build to /next/ beside the live page; P4 flips base/outDir to the root.
+// Builds INTO THE REPO ROOT: index.html + assets/. The root also holds the fiddles archive,
+// the cathode demo and classic/, so never empty it — `npm run build` clears only ../assets.
 export default defineConfig({
   plugins: [vue(), staticPage()],
-  base: '/next/',
+  base: '/',
   define: { __STATS__: JSON.stringify(stats) },
-  build: { outDir: '../next', emptyOutDir: true },
+  build: { outDir: '..', emptyOutDir: false },
 })
