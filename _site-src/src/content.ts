@@ -79,3 +79,11 @@ export const CHIPS = [
   ['Vue', 'vue'], ['React', 'react'], ['D3', 'd3'], ['three.js', 'three'], ['RxJS', 'rxjs'],
   ['SVG', 'svg'], ['tween.js', 'tween'], ['Angular', 'angular'], ['ExtJS', 'extjs'], ['jQuery / ES6', 'jquery'],
 ] as const
+
+/** Numbers derived at build time from the gallery manifest (vite.config.ts) — never hand-typed. */
+export interface Stats {
+  total: number        // fiddles in the gallery
+  live: number         // ...that run live in the browser
+  frameworks: number   // distinct frameworks/languages
+  libs: number         // libraries listed on this page
+}
