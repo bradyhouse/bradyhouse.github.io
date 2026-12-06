@@ -122,3 +122,26 @@
     .win-shot{display:block;flex:none;height:180px;background:#05080c center top/cover no-repeat;border:1px solid var(--line);border-radius:8px}
     .win-frame{width:100%;height:100%;border:0;background:#060d06}
     .island-ws .cc.cc-focused{border-color:rgba(51,255,51,.6);box-shadow:0 0 0 1px rgba(51,255,51,.25),0 0 28px rgba(51,255,51,.18),0 8px 40px rgba(0,0,0,.75)}
+
+    /* ---------- P3: bezels, reserved space, a11y, motion ---------- */
+    /* island panels get a visible bezel — the glass alone vanishes into the page */
+    .has-js #term,.island-grid,.gauge{border:1px solid var(--line);border-radius:var(--radius);background:#050c05;overflow:hidden;box-shadow:inset 0 0 40px rgba(51,255,51,.05)}
+    /* hold each island's height while the static HTML is swapped out: no layout shift */
+    .has-js:not(.no-islands) #stats{height:294px;overflow:hidden}
+    .has-js:not(.no-islands) #stats .stats{visibility:hidden}
+    @media(min-width:701px){
+      .has-js:not(.no-islands) #stats{height:140px}
+      .has-js:not(.no-islands) #libs{height:330px;overflow:hidden}
+      .has-js:not(.no-islands) #libs .grid{visibility:hidden}
+      .has-js:not(.no-islands) #projects{height:560px;overflow:hidden}
+      .has-js:not(.no-islands) #projects .feature{visibility:hidden}
+    }
+    a:focus-visible,button:focus-visible{outline:2px solid var(--phos);outline-offset:2px;border-radius:4px}
+    @media(max-width:560px){.flagship::before{position:static;display:block;margin-bottom:-2px}}
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .crt .role .cursor{animation:none}
+      .card,.feature,.chips a,.crt .links a{transition:none}
+      .card:hover,.feature:hover{transform:none}
+    }
+    .note a{text-decoration:underline;text-underline-offset:2px}

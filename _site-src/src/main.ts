@@ -38,11 +38,20 @@ function island(el: HTMLElement | null, comp: Component, query = 'all') {
 const byId = (id: string) => document.getElementById(id)
 const WIDE = '(min-width: 701px)'     // phones keep the flat cards
 
+// `no-islands` releases the space CSS reserves for the islands and un-hides the static page.
+const noIslands = () => document.documentElement.classList.add('no-islands')
+
 if (!hasWebGL()) {
-  byId('term')?.remove()              // static page stays as-is
+  byId('term')?.remove()
+  noIslands()
 } else {
-  island(byId('term'), HeroTerminal)
-  island(byId('libs'), LibGrid, WIDE)
-  island(byId('stats'), StatsGauges)
-  island(byId('projects'), ProjectsWorkspace, WIDE)
+  try {
+    island(byId('term'), HeroTerminal)
+    island(byId('libs'), LibGrid, WIDE)
+    island(byId('stats'), StatsGauges)
+    island(byId('projects'), ProjectsWorkspace, WIDE)
+  } catch (e) {
+    console.error(e)
+    noIslands()
+  }
 }

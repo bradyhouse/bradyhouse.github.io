@@ -26,7 +26,7 @@ export function renderPage(st: Stats): string {
       <div class="links">
         ${heroLinks}
       </div>
-      <div id="term" class="island" aria-hidden="true"></div>
+      <div id="term" class="island" role="region" aria-label="Interactive terminal — type help"></div>
     </div>
   </header>
 
