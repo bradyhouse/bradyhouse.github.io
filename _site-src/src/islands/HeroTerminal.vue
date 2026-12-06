@@ -7,7 +7,7 @@ const entries = ref<LogEntry[]>([
   { text: 'cathode terminal — try `help`', level: 'success' },
 ])
 
-const HELP = ['ls            list the libraries', 'open <name>   open one (cathode, fiddle, …)', 'fiddles       the 540-fiddle gallery', 'clear']
+const HELP = ['ls            list the libraries', 'open <name>   open one (cathode, fiddle, …)', `fiddles       the ${__STATS__.total}-fiddle gallery`, 'clear']
 
 function submit(raw: string) {
   const cmd = raw.trim()

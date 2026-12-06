@@ -100,3 +100,25 @@
     .has-js #term{display:block;height:200px;margin-top:28px}   /* space reserved up front: no layout shift on mount */
     #libs .island-grid{height:330px}
     @media(max-width:700px){.has-js #term{height:180px;margin-top:22px}}
+
+    /* ---------- P2: numbers + project windows ---------- */
+    .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;font-family:var(--mono)}
+    .stats>div{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+    .stats dt{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);order:2}
+    .stats dd{font-size:30px;color:var(--phos);text-shadow:0 0 10px rgba(51,255,51,.3)}
+    .stats>div{display:flex;flex-direction:column}
+    .gauge-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+    .gauge{height:140px;min-width:0}
+    /* .cathode-workspace is flex:1 — it needs a flex-column parent or it collapses to 0px tall */
+    .island-ws{position:relative;display:flex;flex-direction:column;height:560px;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--phos-bg);
+      --cc-base:#060d06;--cc-surface:#0a140a;--cc-header:#030703;--cc-grid-line:rgba(51,255,51,.35);
+      --cc-border:#0f2a0f;--cc-border-2:#1d4a1d;--cc-accent:#33ff33;--cc-accent-text:#33ff33;
+      --cc-tx1:#d7e6d7;--cc-tx2:#7fbf7f;--cc-tx3:#4a7a4a}
+    .win-body{height:100%;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;color:var(--text)}
+    .win-body .tech{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--phos-dim);text-transform:uppercase}
+    .win-body p{font-size:13.5px;color:var(--muted)}
+    .win-body .go{display:flex;gap:16px;font-family:var(--mono);font-size:12.5px}
+    .win-body .go a{color:var(--phos)}.win-body .go a.src{color:var(--muted)}
+    .win-shot{display:block;flex:none;height:180px;background:#05080c center top/cover no-repeat;border:1px solid var(--line);border-radius:8px}
+    .win-frame{width:100%;height:100%;border:0;background:#060d06}
+    .island-ws .cc.cc-focused{border-color:rgba(51,255,51,.6);box-shadow:0 0 0 1px rgba(51,255,51,.25),0 0 28px rgba(51,255,51,.18),0 8px 40px rgba(0,0,0,.75)}
