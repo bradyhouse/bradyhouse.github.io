@@ -11971,6 +11971,81 @@
     ]
   },
   {
+    "framework": "react",
+    "name": "fiddle-0025-CanvasGaugeTs",
+    "friendly": "CanvasGaugeTs",
+    "url": "f/react/fiddle-0025-CanvasGaugeTs/",
+    "thumb": "thumbs/react__fiddle-0025-CanvasGaugeTs.png",
+    "live": true,
+    "files": [
+      "package.json",
+      "playwright.config.ts",
+      "public/favicon.svg",
+      "public/icons.svg",
+      "README.md",
+      "src/App.css",
+      "src/App.tsx",
+      "src/Gauge.tsx",
+      "src/index.css",
+      "src/main.tsx",
+      "tests/smoke.spec.ts",
+      "tsconfig.app.json",
+      "tsconfig.json",
+      "tsconfig.node.json",
+      "vite.config.ts"
+    ],
+    "title": "Canvas Gauge",
+    "desc": "Rung 1 of the React-on-Cathode ladder: a plain Canvas 2D gauge as a React component — refs, effects and a prop-driven redraw. No Cathode yet; this is the skeleton the Cathode wrapper will reuse. Exercise: src/Gauge.tsx is a stub for you to write; npm test defines done.",
+    "date": "12/05/2026",
+    "tags": [
+      "react",
+      "hooks",
+      "useRef",
+      "useEffect",
+      "canvas",
+      "cathode-ladder"
+    ]
+  },
+  {
+    "framework": "react",
+    "name": "fiddle-0026-CathodeGaugeTs",
+    "friendly": "CathodeGaugeTs",
+    "url": "f/react/fiddle-0026-CathodeGaugeTs/",
+    "thumb": "thumbs/react__fiddle-0026-CathodeGaugeTs.png",
+    "live": true,
+    "files": [
+      "package.json",
+      "playwright.config.ts",
+      "public/favicon.svg",
+      "public/icons.svg",
+      "README.md",
+      "src/App.css",
+      "src/App.tsx",
+      "src/CathodeGauge.tsx",
+      "src/index.css",
+      "src/main.tsx",
+      "tests/smoke.spec.ts",
+      "tsconfig.app.json",
+      "tsconfig.json",
+      "tsconfig.node.json",
+      "vite.config.ts"
+    ],
+    "title": "Cathode Gauge",
+    "desc": "Rung 2 of the React-on-Cathode ladder: wrap Cathode's framework-free drawGauge (from @hetalhouse/cathode/core) in a React component, then animate the needle with requestAnimationFrame and effect cleanup. Exercise: src/CathodeGauge.tsx is a stub for you to write; npm test defines done.",
+    "date": "12/05/2026",
+    "tags": [
+      "react",
+      "hooks",
+      "useEffect",
+      "cleanup",
+      "requestAnimationFrame",
+      "canvas",
+      "cathode",
+      "cathode-ladder"
+    ],
+    "fork": "fiddle-0025-CanvasGaugeTs"
+  },
+  {
     "framework": "rxjs",
     "name": "fiddle-0000-Template",
     "friendly": "Template",
@@ -13598,6 +13673,70 @@
     ],
     "fork": "fiddle-0023-Jupiter",
     "pen": "https://jsfiddle.net/bradyhouse/qLxw1rd0/"
+  },
+  {
+    "framework": "three",
+    "name": "fiddle-0025-Jumpman",
+    "friendly": "Jumpman",
+    "url": "f/three/fiddle-0025-Jumpman/",
+    "thumb": "thumbs/three__fiddle-0025-Jumpman.png",
+    "live": true,
+    "files": [
+      "index.html",
+      "app.js",
+      "README.md"
+    ],
+    "title": "Jumpman",
+    "desc": "A 2.5D three.js tribute to Jumpman — Randy Glover's 1983 platformer for EPYX. The original was donated to the public domain by its authors and disassembled from the 8086 IBM-PC binary by jeff leyda; this fiddle borrows only the mechanics — run the girders, climb the ropes, collect every bomb, and mind the drop — rendered as original neon-phosphor art on a dark 3D board with real lighting, shadows, and bloom. Gameplay is locked to the z = 0 plane (classic side-view platformer feel) but the scene has genuine depth: girders are glowing beams, ropes are hanging cylinders, bombs pulse and bob, and Jumpman is a chunky voxel figure with a two-frame run cycle and a fixed-arc hop. The launch board is a faithful-in-spirit recreation of the first level, \"Easy Does It\" — a full ground floor, three mid tiers stitched together by ropes, and a lone top ledge, with eight bombs placed so every one asks for a climb or a jump and none for a leap of faith. The one mechanic lifted verbatim from the source is the jump: it's a fixed, table-driven arc (the disassembly's own per-frame deltas — up fast, hang at the top, come down) with the direction locked at takeoff and no mid-air steering, so it truncates the instant Jumpman's feet find a girder. You can hop a gap but you can't hop a tier — the ropes are mandatory, exactly as in 1983. Seven lives (the original's count); fall far without landing and Jumpman doesn't get up. Collect all eight bombs to clear the board. The layout is an original \"in the spirit of\" board: level 1's real data lives in an external .dat that isn't part of the public-domain disassembly (only level 5, \"Vampire,\" is embedded in the source), so the girders here are hand-placed rather than decoded. Controls: ← → run · ↑ ↓ climb a rope · SPACE jump / start / restart.",
+    "date": "08/13/2026",
+    "tags": [
+      "three.js",
+      "r164",
+      "es-modules",
+      "importmap",
+      "platformer",
+      "game",
+      "jumpman",
+      "bloom",
+      "postprocessing",
+      "effectcomposer",
+      "unrealbloompass",
+      "shadows"
+    ],
+    "pen": "https://github.com/bradyhouse/house/tree/master/fiddles/three/fiddle-0025-Jumpman"
+  },
+  {
+    "framework": "three",
+    "name": "fiddle-0026-JumpmanLevels",
+    "friendly": "JumpmanLevels",
+    "url": "f/three/fiddle-0026-JumpmanLevels/",
+    "thumb": "thumbs/three__fiddle-0026-JumpmanLevels.png",
+    "live": true,
+    "files": [
+      "index.html",
+      "app.js",
+      "levels.js",
+      "README.md"
+    ],
+    "title": "Jumpman — Five Real Boards",
+    "desc": "An extension of fiddle-0025-Jumpman that swaps the single hand-made board for five real levels decoded straight from the public-domain Jumpman level-editor sources (level01.asm … level05.asm). A small parser reads each file's SCR_TABLE — the game's own five-section format (girders → ladders → upropes → downropes → bombs, each a list of x, y, length tile-runs) — plus the START_POS, NUM_TARGETS, BONUS_VALUE, and LEVEL_NAME header fields, and converts the 320×200 / y-down / 8px-tile coordinates into the fiddle's world units. The five boards (\"Dunno\", \"Klimber\", \"Huarg\", \"Whatever\", and an unnamed fifth) are the editor author's own working levels, rendered exactly as their data specifies — bomb counts (10 / 6 / 11 / 9 / 6) and bonuses match each file's header. What this fork adds over 0025: - Ladders vs. ropes now look different. Ladders are drawn as two rails with rungs; ropes are a single thin bright strand — no more \"everything's a pole.\" - Five distinct boards, each with its own accent hue and its own real layout, framed automatically by a per-board camera fit. - Scoring, bonus, and progression. +100 per bomb, a level bonus on clear (the header value ×100), an extra life every 10,000 points (as in the original), and a clear → next-board flow that runs the full set and ends on a \"you win\" screen. Seven lives; game over when they run out. The mechanics carry over unchanged from 0025 and stay faithful to the 8086 disassembly: the jump is the source's fixed 13-frame arc table (apex ~1.5 tiles, direction locked at takeoff, no air steering, truncates on landing), climbing works on both ropes and ladders, and falling too far is fatal. Controls: ← → run · ↑ ↓ climb a rope or ladder · SPACE jump / start / advance.",
+    "date": "08/13/2026",
+    "tags": [
+      "three.js",
+      "r164",
+      "es-modules",
+      "importmap",
+      "platformer",
+      "game",
+      "jumpman",
+      "level-parser",
+      "retro",
+      "neon",
+      "bloom",
+      "postprocessing"
+    ],
+    "fork": "fiddle-0025-Jumpman",
+    "pen": "https://github.com/bradyhouse/house/tree/master/fiddles/three/fiddle-0026-JumpmanLevels"
   },
   {
     "framework": "tween",
