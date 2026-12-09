@@ -147,3 +147,12 @@ fiddles/chef/test
 .ipynb_checkpoints/
 .venv/
 _site-src/node_modules
+
+# Published fiddles (fiddles/f/) are served as-is: the generic rules above (node/, fiddle, test, ...)
+# were silently dropping source files, so the gallery listed files that 404.
+!/fiddles/f/**/node/
+!/fiddles/f/**/fiddle/
+!/fiddles/f/**/test/
+!/fiddles/f/**/lib/
+!/fiddles/f/**/docs/
+!/fiddles/f/**/package-lock.json
