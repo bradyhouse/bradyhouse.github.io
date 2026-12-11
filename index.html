@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Brady House — UI / Front-End Engineer. Published npm libraries (@stratchai suite, @hetalhouse/fiddle), the strategy-referee evaluator, and a 540-fiddle interactive gallery spanning a decade of framework experiments.">
+  <meta name="description" content="Brady House — UI / Front-End Engineer. Rooply Art on the App Store, published npm libraries (@stratchai suite, @hetalhouse/fiddle), the strategy-referee evaluator, and a 540-fiddle interactive gallery spanning a decade of framework experiments.">
   <meta name="author" content="bradyhouse@gmail.com">
   <title>Brady House — UI / Front-End Engineer</title>
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bradyhouse.github.io/">
   <meta property="og:title" content="Brady House — UI / Front-End Engineer">
-  <meta property="og:description" content="Published npm libraries (@stratchai suite, @hetalhouse/fiddle), the strategy-referee evaluator, and a 540-fiddle interactive gallery.">
+  <meta property="og:description" content="Rooply Art on the App Store, published npm libraries (@stratchai suite, @hetalhouse/fiddle), the strategy-referee evaluator, and a 540-fiddle interactive gallery.">
   <meta property="og:image" content="https://bradyhouse.github.io/resources/images/og-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -106,6 +106,12 @@
     .feature-body .go{display:flex;gap:16px;margin-top:6px;font-family:var(--mono);font-size:12.5px}
     .feature-body .go a{color:var(--phos)}.feature-body .go a.src{color:var(--muted)}
     .feature-body .go a:hover{text-decoration:underline}
+    .feature + .feature{margin-top:14px}
+    .app-shots{display:flex;align-items:center;justify-content:center;gap:12px;padding:24px 20px;background:var(--phos-bg);min-width:0}
+    .app-shots img{display:block;width:31%;max-width:180px;height:auto;border-radius:16px;border:1px solid var(--hero-chip-line)}
+    .app-name{display:flex;align-items:center;gap:12px}
+    .app-name img{border-radius:9px}
+    @media(max-width:880px){.feature.app{grid-template-columns:1fr}}
     @media(max-width:680px){.feature{grid-template-columns:1fr}.feature-shot{min-height:200px;border-right:0;border-bottom:1px solid var(--line)}}
 
     /* ---------- chips ---------- */
@@ -129,7 +135,7 @@
       <div class="prompt">brady@house:~ $ whoami</div>
       <h1>Brady House</h1>
       <div class="role">UI / Front-End Engineer<span class="cursor"></span></div>
-      <p class="tag">I build UI and ship libraries — the <code>@hetalhouse</code> frontend libs (the cathode CRT workspace, the fiddle portfolio CLI), the <code>@stratchai</code> systematic-trading suite, and a decade+ of framework experience.</p>
+      <p class="tag">I build UI and ship libraries — the <code>@hetalhouse</code> frontend libs (the cathode CRT workspace, the fiddle portfolio CLI), the <code>@stratchai</code> systematic-trading suite, <em>Rooply Art</em> on the App Store, and a decade+ of framework experience.</p>
       <div class="links">
         <a href="https://www.linkedin.com/in/bradyhouse" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/bradyhouse" target="_blank" rel="noopener">GitHub</a>
@@ -164,6 +170,21 @@
 
     <section class="sec">
       <h2>Latest Projects</h2>
+      <div class="feature app">
+        <a class="app-shots" href="https://apps.apple.com/us/app/rooply-art/id6842464718" target="_blank" rel="noopener" aria-label="Rooply Art on the App Store">
+          <img src="resources/images/rooply/start.jpg" width="440" height="956" alt="Rooply start screen: a before-and-after slider over a lighthouse photo" loading="lazy">
+          <img src="resources/images/rooply/painted.jpg" width="440" height="956" alt="Pelicans on a pier painted in the style of The Starry Night, framed and captioned" loading="lazy">
+          <img src="resources/images/rooply/panels.jpg" width="440" height="956" alt="The same pier photo in four styles, side by side in one picture" loading="lazy">
+        </a>
+        <div class="feature-body">
+          <span class="tech">Swift · SwiftUI · Core ML · iOS</span>
+          <h3 class="app-name"><img src="resources/images/rooply/icon.png" width="40" height="40" alt=""><a href="https://apps.apple.com/us/app/rooply-art/id6842464718" target="_blank" rel="noopener">Rooply Art</a></h3>
+          <p>An iPhone app that turns photos and short clips into paintings, <em>entirely on the device</em>: no upload, no account, no tracking. Now on the App Store.</p>
+          <p>It began as a rebuild of the idea behind Artisto, a 2016 video style-transfer app that painted on its own servers and has since disappeared. I built the engine as a Swift package, proved it with a Mac command-line tool, trained 21 neural styles from public-domain art, added 10 filter looks, then shipped the SwiftUI app: cropping, frames, captions and multi-style panels.</p>
+          <div class="go"><a href="https://apps.apple.com/us/app/rooply-art/id6842464718" target="_blank" rel="noopener">App Store →</a><a class="src" href="https://hetalhouse.github.io/rooply/" target="_blank" rel="noopener">support</a><a class="src" href="https://hetalhouse.github.io/rooply/privacy.html" target="_blank" rel="noopener">privacy</a></div>
+        </div>
+      </div>
+
       <div class="feature">
         <a class="feature-shot" href="https://strategy-referee.vercel.app/" target="_blank" rel="noopener" style="background-image:url(resources/images/strategy-referee.png)"></a>
         <div class="feature-body">
