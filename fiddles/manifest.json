@@ -244,10 +244,11 @@
     "name": "fiddle-0002-ResizeableAgGrid",
     "friendly": "ResizeableAgGrid",
     "url": "f/angular/fiddle-0002-ResizeableAgGrid/",
-    "thumb": null,
-    "live": false,
+    "thumb": "thumbs/angular__fiddle-0002-ResizeableAgGrid.png",
+    "live": true,
     "files": [
-      "index.html"
+      "index.html",
+      "resources/css/custom.css"
     ]
   },
   {
@@ -12024,8 +12025,11 @@
       "src/App.css",
       "src/App.tsx",
       "src/CathodeGauge.tsx",
+      "src/feed.ts",
       "src/index.css",
       "src/main.tsx",
+      "src/useFeed.ts",
+      "src/useMedia.ts",
       "tests/smoke.spec.ts",
       "tsconfig.app.json",
       "tsconfig.json",
@@ -12033,17 +12037,17 @@
       "vite.config.ts"
     ],
     "title": "Cathode Gauge",
-    "desc": "Rung 2 of the React-on-Cathode ladder: wrap Cathode's framework-free drawGauge (from @hetalhouse/cathode/core) in a React component, then animate the needle with requestAnimationFrame and effect cleanup. Exercise: src/CathodeGauge.tsx is a stub for you to write; npm test defines done.",
+    "desc": "A live, simulated long/short book drawn with Cathode's drawGauge inside React: a hero gauge with a margin meter, three per-book gauges, three themes, pause, a volatility knob and shock buttons. Needles glide with requestAnimationFrame; the feed is an external store read with useSyncExternalStore.",
     "date": "12/05/2026",
     "tags": [
       "react",
       "hooks",
       "useEffect",
+      "useSyncExternalStore",
       "cleanup",
       "requestAnimationFrame",
       "canvas",
-      "cathode",
-      "cathode-ladder"
+      "cathode"
     ],
     "fork": "fiddle-0025-CanvasGaugeTs"
   },
@@ -12941,8 +12945,8 @@
     "name": "fiddle-0002-WebGlDetection",
     "friendly": "WebGlDetection",
     "url": "f/three/fiddle-0002-WebGlDetection/",
-    "thumb": null,
-    "live": false,
+    "thumb": "thumbs/three__fiddle-0002-WebGlDetection.png",
+    "live": true,
     "files": [
       "index.html",
       "app.js",
@@ -12963,8 +12967,8 @@
     "name": "fiddle-0003-18Spheres",
     "friendly": "18Spheres",
     "url": "f/three/fiddle-0003-18Spheres/",
-    "thumb": null,
-    "live": false,
+    "thumb": "thumbs/three__fiddle-0003-18Spheres.png",
+    "live": true,
     "files": [
       "index.html",
       "app.js",
@@ -12990,8 +12994,8 @@
     "name": "fiddle-0004-FlyingSpheres",
     "friendly": "FlyingSpheres",
     "url": "f/three/fiddle-0004-FlyingSpheres/",
-    "thumb": null,
-    "live": false,
+    "thumb": "thumbs/three__fiddle-0004-FlyingSpheres.png",
+    "live": true,
     "files": [
       "index.html",
       "app.js",
