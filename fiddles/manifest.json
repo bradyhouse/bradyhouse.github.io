@@ -1221,6 +1221,49 @@
     ]
   },
   {
+    "framework": "angular",
+    "name": "fiddle-0042-VadliAlbumTs",
+    "friendly": "VadliAlbumTs",
+    "url": "f/angular/fiddle-0042-VadliAlbumTs/",
+    "thumb": "thumbs/angular__fiddle-0042-VadliAlbumTs.png",
+    "live": true,
+    "files": [
+      "angular.json",
+      "package.json",
+      "playwright.config.ts",
+      "README.md",
+      "src/app/app.component.css",
+      "src/app/app.component.html",
+      "src/app/app.component.ts",
+      "src/app/app.config.ts",
+      "src/app/app.routes.ts",
+      "src/index.html",
+      "src/main.ts",
+      "src/styles.css",
+      "tests/smoke.spec.ts",
+      "tsconfig.app.json",
+      "tsconfig.json",
+      "tsconfig.spec.json"
+    ],
+    "title": "Vadli in Angular",
+    "desc": "The Vadli photo-album control (a drifting, clickable, shareable cloud of photos with picks, a contact sheet and share links) used from Angular through @hetalhouse/vadli-angular: a standalone component with signal inputs and outputs. A side panel shows how inputs map to the control: live inputs (title, view, footer) update it in place, a structural input (the photos) starts it over, a counter proves which is which, and a viewChild drives it (pick, open, clear). The control animates every frame, so it runs outside Angular's zone and its outputs come back into it. Runs on generated sample photos, so it needs no key and no network.",
+    "date": "12/16/2026",
+    "tags": [
+      "angular",
+      "typescript",
+      "standalone-components",
+      "signals",
+      "computed",
+      "viewchild",
+      "input",
+      "output",
+      "ngzone",
+      "onpush",
+      "wrapper",
+      "photo-album"
+    ]
+  },
+  {
     "framework": "ant",
     "name": "fiddle-0000-Template",
     "friendly": "Template",
@@ -9844,6 +9887,46 @@
     ]
   },
   {
+    "framework": "next",
+    "name": "fiddle-0006-VadliAlbum",
+    "friendly": "VadliAlbum",
+    "url": "f/next/fiddle-0006-VadliAlbum/",
+    "thumb": "thumbs/next__fiddle-0006-VadliAlbum.png",
+    "live": true,
+    "files": [
+      "AGENTS.md",
+      "eslint.config.mjs",
+      "next-env.d.ts",
+      "next.config.ts",
+      "package.json",
+      "playwright.config.ts",
+      "README.md",
+      "src/app/album.tsx",
+      "src/app/globals.css",
+      "src/app/layout.tsx",
+      "src/app/page.tsx",
+      "tests/smoke.spec.ts",
+      "tsconfig.json"
+    ],
+    "title": "Vadli in Next.js",
+    "desc": "The Vadli photo-album control (a drifting, clickable, shareable cloud of photos with picks, a contact sheet and share links) in a Next.js App Router page, through @hetalhouse/vadli-react. A Server Component prepares the data at build time and hands it, as plain JSON props, to a 'use client' component that owns the control. The server's HTML is only an empty box: the control starts in the browser after hydration, and a test proves it by fetching the raw HTML. Runs on generated sample photos, so it needs no key and no network.",
+    "date": "12/16/2026",
+    "tags": [
+      "next",
+      "nextjs",
+      "app-router",
+      "server-components",
+      "client-components",
+      "use-client",
+      "hydration",
+      "static-export",
+      "ssr",
+      "wrapper",
+      "photo-album",
+      "vadli"
+    ]
+  },
+  {
     "framework": "node",
     "name": "fiddle-0000-Template",
     "friendly": "Template",
@@ -12050,6 +12133,45 @@
       "cathode"
     ],
     "fork": "fiddle-0025-CanvasGaugeTs"
+  },
+  {
+    "framework": "react",
+    "name": "fiddle-0027-VadliAlbumTs",
+    "friendly": "VadliAlbumTs",
+    "url": "f/react/fiddle-0027-VadliAlbumTs/",
+    "thumb": "thumbs/react__fiddle-0027-VadliAlbumTs.png",
+    "live": true,
+    "files": [
+      "package.json",
+      "playwright.config.ts",
+      "public/favicon.svg",
+      "README.md",
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css",
+      "src/main.tsx",
+      "tests/smoke.spec.ts",
+      "tsconfig.app.json",
+      "tsconfig.json",
+      "tsconfig.node.json",
+      "vite.config.ts"
+    ],
+    "title": "Vadli in React",
+    "desc": "The Vadli photo-album control (a drifting, clickable, shareable cloud of photos with picks, a contact sheet and share links) used from React through @hetalhouse/vadli-react: a component and a useVadli() hook. A side panel shows how props map to the control: live options (title, view, footer) update it in place, a structural option (the photos) starts it over, a counter proves which is which, and a ref drives it (pick, open, clear). Runs on generated sample photos, so it needs no key and no network.",
+    "date": "12/16/2026",
+    "tags": [
+      "react",
+      "typescript",
+      "hooks",
+      "useEffect",
+      "useRef",
+      "forwardRef",
+      "useImperativeHandle",
+      "strictmode",
+      "wrapper",
+      "photo-album",
+      "vadli"
+    ]
   },
   {
     "framework": "rxjs",
