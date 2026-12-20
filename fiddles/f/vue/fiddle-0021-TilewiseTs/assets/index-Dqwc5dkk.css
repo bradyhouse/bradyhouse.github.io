@@ -1,0 +1,1 @@
+*,:before,:after{box-sizing:border-box;margin:0;padding:0}html,body{background:#07040f;height:100%;overflow:hidden}.tw-stage{touch-action:none;position:fixed;inset:0}.tw-hud{color:#ff9ee6;opacity:.75;pointer-events:none;max-width:360px;font:12px/1.5 ui-monospace,Menlo,monospace;position:fixed;bottom:10px;left:12px}@media (width<=720px){.tw-hud{display:none}}
