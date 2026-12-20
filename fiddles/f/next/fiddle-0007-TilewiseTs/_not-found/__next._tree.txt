@@ -1,4 +1,5 @@
-:HL["/fiddles/f/next/fiddle-0007-TilewiseTs/_next/static/chunks/03itgeex16h71.css","style"]
+:HL["/fiddles/f/next/fiddle-0007-TilewiseTs/_next/static/chunks/1z_mbvpkjhpd5.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"9Rw_IaRfUzAEuSDS6BUgO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"7g_2UG_EFRidpBv4dyYBF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
